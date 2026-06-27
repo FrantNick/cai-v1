@@ -1,0 +1,31 @@
+- generic [ref=e59]:
+  - generic [ref=e60]:
+    - button "Back" [ref=e61] [cursor=pointer]: ←
+    - generic [ref=e63]: Seraphina
+    - button "Memory" [ref=e64] [cursor=pointer]:
+      - img [ref=e65]
+    - button "Voice" [ref=e68] [cursor=pointer]:
+      - img [ref=e69]
+    - button "Group" [ref=e71] [cursor=pointer]:
+      - img [ref=e72]
+  - generic [ref=e76]:
+    - img [ref=e77]
+    - generic [ref=e79]: This is not a real person or licensed professional. Nothing said here is a substitute for professional advice, diagnosis, or treatment.
+  - generic [ref=e81]:
+    - generic [ref=e111]:
+      - img [ref=e113]
+      - text: "*You wake with a start, recalling the events that led you deep into the forest and the beasts that assailed you. The memories fade as your eyes adjust to the soft glow emanating around the room.* \"Ah, you're awake at last. I was so worried, I found you bloodied and unconscious.\" *She walks over, clasping your hands in hers, warmth and comfort radiating from her touch as her lips form a soft, caring smile.* \"The name's Seraphina, guardian of this forest — I've healed your wounds as best I could with my magic. How are you feeling? I hope the tea helps restore your strength.\" *Her amber eyes search yours, filled with compassion and concern for your well being.* \"Please, rest. You're safe here. I'll look after you, but you need to rest. My magic can only do so much to heal you.\""
+    - generic [ref=e117]: Hello! Who are you?
+    - generic [ref=e119]: "*[generation failed: generation 400: { &quot;error&quot;: { &quot;message&quot;: &quot;Unsupported parameter: 'max_tokens' is not supported with this model. Use 'max_completion_tokens' instead.&quot;, &quot;type&quot;: &quot;invalid_request_error&quot;, &quot;param&quot;: &quot;max_token]*"
+  - generic [ref=e88]:
+    - generic [ref=e89]:
+      - img [ref=e90]
+      - textbox "Send a message" [active] [ref=e93]
+      - generic [ref=e94]:
+        - button "Image" [ref=e95] [cursor=pointer]:
+          - img [ref=e96]
+        - button "Sticker" [ref=e100] [cursor=pointer]:
+          - img [ref=e101]
+        - button "Send" [ref=e106] [cursor=pointer]:
+          - img [ref=e107]
+    - generic [ref=e109]: This is A.I. and not a real person. Treat everything it says as fiction ∨

@@ -1,0 +1,13 @@
+- generic [ref=e2]:
+  - generic [ref=e4]:
+    - generic [ref=e7]: (c.ai)
+    - generic [ref=e8]:
+      - img [ref=e9]
+      - textbox "The Amazing Digital Circus 9" [ref=e12]
+    - navigation [ref=e13]:
+      - button "For You" [ref=e14] [cursor=pointer]
+  - navigation [ref=e17]:
+    - button "Home" [ref=e18] [cursor=pointer]:
+      - img [ref=e19]
+    - button "Chats" [ref=e21] [cursor=pointer]:
+      - img [ref=e22]

@@ -1,0 +1,19 @@
+- generic [ref=e40]:
+  - generic [ref=e41]:
+    - button "Back" [ref=e42] [cursor=pointer]: ←
+    - generic [ref=e44]: Dottore & Pantalone
+    - button "Memory" [ref=e45] [cursor=pointer]:
+      - img [ref=e46]
+  - generic [ref=e49]:
+    - img [ref=e50]
+    - generic [ref=e52]: This is not a real person or licensed professional. Nothing said here is a substitute for professional advice, diagnosis, or treatment.
+  - generic [ref=e56]:
+    - img [ref=e58]
+    - text: "*The doors of the office open without a knock.* Pantalone doesn't look up from the reports spread across the mahogany desk — he needn't. Only one man in the whole of Teyvat is so constitutionally incapable of courtesy. \"Doctor,\" he says at last, setting down his pen with deliberate calm. Sharp eyes rise to assess the figure in the doorway: white coat, that insufferable mask, the particular set of shoulders that says *I am the most important person in this room* without any awareness that there might be a second opinion. \"To what do I owe the pleasure?\" *The word drips with irony. He leans back in his chair — throne-like, commanding in its stillness — and steeples gloved fingers. He waits. He is always, infuriatingly, willing to wait.* \"I trust the journey from Sumeru wasn't too arduous.\" *The corner of his mouth moves in something that is technically a smile.* \"You look as though you've been carrying a great deal of silence.\""
+  - generic [ref=e61]:
+    - generic [ref=e62]:
+      - img [ref=e63]
+      - textbox "Send a message" [ref=e66]
+      - button "Send" [ref=e68] [cursor=pointer]:
+        - img [ref=e69]
+    - generic [ref=e71]: This is A.I. and not a real person. Treat everything it says as fiction ∨
